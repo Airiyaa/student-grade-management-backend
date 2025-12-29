@@ -1,0 +1,19 @@
+spring:
+  profiles:
+    active: dev
+  sql:
+    init:
+      mode: never
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl # 开发期可关闭
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: info
+    com.xx.sgm: debug
