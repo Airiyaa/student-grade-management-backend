@@ -1,5 +1,7 @@
 # 学生成绩管理系统后端
 
+**GitHub仓库**: https://github.com/Airiyaa/student-grade-management-backend
+
 ## 已完成功能
 
 ### 1. 基础架构
